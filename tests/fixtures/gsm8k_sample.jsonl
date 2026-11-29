@@ -1,0 +1,6 @@
+{"question": "Mia has 3 boxes with 4 pens in each box. She gives away 5 pens. How many pens does she have left?", "answer": "Mia has 3*4=<<3*4=12>>12 pens.\nAfter giving some away she has 12-5=<<12-5=7>>7 pens.\n#### 7"}
+{"question": "A bakery sells 18 rolls in the morning and twice as many in the afternoon. How many rolls does it sell in total?", "answer": "In the afternoon it sells 18*2=<<18*2=36>>36 rolls.\nIn total it sells 18+36=<<18+36=54>>54 rolls.\n#### 54"}
+{"question": "Sam splits 5 apples between 2 friends equally. How many apples does each friend get?", "answer": "Each friend gets 5/2=<<5/2=2.5>>2.5 apples.\n#### 2.5"}
+{"question": "A train has 6 cars with 20 seats each. 37 seats are taken. How many seats are free?", "answer": "There are 6*20=<<6*20=120>>120 seats.\nFree seats are 120-37=<<120-37=83>>83.\n#### 83"}
+{"question": "Lea reads 12 pages a day for 7 days. How many pages does she read?", "answer": "She reads 12*7=<<12*7=84>>84 pages.\n#### 84"}
+{"question": "A farm has 1,200 hens and buys 300 more. How many hens does it have?", "answer": "It has 1200+300=<<1200+300=1500>>1500 hens.\n#### 1,500"}

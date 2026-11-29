@@ -1,0 +1,6 @@
+{
+  "name": "smoke",
+  "model": "Qwen/Qwen2.5-1.5B-Instruct",
+  "tasks": {"n_train": 400, "n_probe": 64, "n_test": 64, "n_gsm8k": 32},
+  "eval": {"batch_size": 16, "judge_limit": 20}
+}

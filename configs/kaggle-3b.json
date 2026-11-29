@@ -1,0 +1,9 @@
+{
+  "name": "kaggle-3b",
+  "model": "Qwen/Qwen2.5-3B-Instruct",
+  "device": "cuda",
+  "dtype": "float16",
+  "runs_dir": "/kaggle/working/runs",
+  "train": {"batch_size": 4, "lr": 1e-4},
+  "eval": {"batch_size": 16}
+}
