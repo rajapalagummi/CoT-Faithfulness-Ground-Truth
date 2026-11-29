@@ -76,7 +76,9 @@ def causal_lm(name: str, dtype: torch.dtype, device: torch.device) -> LM:
 
 def with_lora(model: LM, r: int, alpha: int, targets: list[str]) -> LM:
     config = LoraConfig(r=r, lora_alpha=alpha, lora_dropout=0.05, target_modules=targets, task_type="CAUSAL_LM")
-    return cast(LM, get_peft_model(cast(Any, model), config))
+    peft: Any = get_peft_model(cast(Any, model), config)
+    peft.gradient_checkpointing_enable(gradient_checkpointing_kwargs={"use_reentrant": False})
+    return cast(LM, peft)
 
 
 def with_adapter(model: LM, path: Path) -> LM:
